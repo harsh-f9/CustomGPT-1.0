@@ -1,0 +1,6 @@
+{
+  "name": "CustomGPT 1.0",
+  "description": "A  tutor that provides structured, step-by-step explanations for problems, following a specific pedagogical format. Contains many instruction set",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
